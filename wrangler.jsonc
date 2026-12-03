@@ -1,0 +1,13 @@
+{
+  "name": "contador-de-muestra",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-09-06",
+  "workers_dev": false,
+  "dev": { "ip": "127.0.0.1", "port": 8787 },
+  "vars": {
+    "SITE_ALLOWLIST": "demo",
+    "ALLOWED_ORIGINS": "http://127.0.0.1:8787,http://localhost:8787"
+  },
+  "durable_objects": { "bindings": [{ "name": "COUNTER_DO", "class_name": "VisitorCounterDO" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["VisitorCounterDO"] }]
+}
