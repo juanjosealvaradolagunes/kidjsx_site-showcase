@@ -72,7 +72,7 @@ This local portfolio demo tracks fictional visits and page views with a TypeScri
 
 ## Autor
 
-Juan Jose Alvarado Lagunes · [Portafolio](https://universotjsx.com) · [GitHub](https://github.com/juanjosealvaradolagunes) · LinkedIn pendiente: `[URL_LINKEDIN]`.
+Juan Jose Alvarado Lagunes · [Portafolio](https://universotjsx.com) · [GitHub](https://github.com/juanjosealvaradolagunes) · [LinkedIn](https://www.linkedin.com/in/juan-jose-alvarado-lagunes-16b56729b).
 
 ## Licencia
 
